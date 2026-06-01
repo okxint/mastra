@@ -1,5 +1,13 @@
 # mastra
 
+## 1.10.3-alpha.5
+
+### Patch Changes
+
+- Updated dependencies:
+  - @mastra/deployer@1.38.0-alpha.5
+  - @mastra/core@1.38.0-alpha.5
+
 ## 1.10.3-alpha.4
 
 ### Patch Changes

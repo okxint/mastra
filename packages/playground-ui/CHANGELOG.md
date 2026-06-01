@@ -1,5 +1,14 @@
 # @mastra/playground-ui
 
+## 31.0.0-alpha.5
+
+### Patch Changes
+
+- Updated dependencies [[`66d65f5`](https://github.com/mastra-ai/mastra/commit/66d65f58e4b1f862c7f7928866a4426f8de9d583)]:
+  - @mastra/client-js@1.22.0-alpha.5
+  - @mastra/react@0.4.3-alpha.5
+  - @mastra/core@1.38.0-alpha.5
+
 ## 31.0.0-alpha.4
 
 ### Patch Changes

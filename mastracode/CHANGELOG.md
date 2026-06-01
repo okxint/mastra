@@ -1,5 +1,12 @@
 # mastracode
 
+## 0.21.2-alpha.5
+
+### Patch Changes
+
+- Updated dependencies:
+  - @mastra/core@1.38.0-alpha.5
+
 ## 0.21.2-alpha.4
 
 ### Patch Changes

@@ -1,5 +1,12 @@
 # @mastra/longmemeval
 
+## 1.0.45-alpha.5
+
+### Patch Changes
+
+- Updated dependencies:
+  - @mastra/core@1.38.0-alpha.5
+
 ## 1.0.45-alpha.4
 
 ### Patch Changes

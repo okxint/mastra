@@ -1,5 +1,13 @@
 # @mastra/koa
 
+## 1.5.9-alpha.5
+
+### Patch Changes
+
+- Updated dependencies [[`66d65f5`](https://github.com/mastra-ai/mastra/commit/66d65f58e4b1f862c7f7928866a4426f8de9d583)]:
+  - @mastra/server@1.38.0-alpha.5
+  - @mastra/core@1.38.0-alpha.5
+
 ## 1.5.9-alpha.4
 
 ### Patch Changes
